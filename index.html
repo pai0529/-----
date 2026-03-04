@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+
+<html lang="en">
+    <head>
+        <title>POPCAT CLASSIC</title>
+        <style>
+            * {
+                margin: 0;
+                padding: 0;
+                box-sizing: border-box;
+            }
+
+            body {
+                width: 100%;
+                height: 100vh;
+                font-family: sans-serif;
+                user-select: none;
+            }
+
+            .container {
+                height: 100vh;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                background-color: #bdaa90;
+            }
+
+            .title-box {
+                width: 80%;
+                max-width: 600px;
+                margin-top: 2em;
+            }
+
+            .title-box img {
+                width: 100%;
+                height: auto;
+                display: block;
+            }
+
+            .text-box {
+                width: 100%;
+                max-width: 800px;
+                display: flex;
+                justify-content: center;
+                align-items: flex-start;
+                flex: 1;
+                flex-direction: column;
+            }
+
+            #click-count {
+                font-size: 80px;
+                color: white;
+                -webkit-text-stroke: 3px black;
+              
+                background-image: url('imgs/p.png');
+                background-position: bottom;
+                background-size: contain;
+                background-repeat: no-repeat;
+                padding: 20px;
+                flex: 1;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                width: 100%;
+            }
+
+            #op {
+                background-image: url('imgs/op.png');
+                background-position: bottom;
+                background-size: contain;
+                background-repeat: no-repeat;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="container">
+            <div class="title-box">
+                <img src="imgs/popcat.svg" alt="POPCAT CLASSIC">
+            </div>
+            <div class="text-box">
+                <div id="click-count">0</div>
+                <div id="op"></div>
+            </div>
+        </div>
+    </body>
+</html>
