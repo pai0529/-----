@@ -47,28 +47,28 @@
                 flex-direction: column;
             }
 
-            #click-count {
+            .cat-display {
                 font-size: 80px;
                 color: white;
                 -webkit-text-stroke: 3px black;
-              
-                background-image: url('imgs/p.png');
-                background-position: bottom;
+                background-position: center;
                 background-size: contain;
                 background-repeat: no-repeat;
                 padding: 20px;
                 flex: 1;
                 display: flex;
                 justify-content: center;
-                align-items: center;
+                align-items: flex-start;
                 width: 100%;
+                padding-top: 60px;
             }
 
-            #op {
+            #cat-mouth-open {
                 background-image: url('imgs/op.png');
-                background-position: bottom;
-                background-size: contain;
-                background-repeat: no-repeat;
+            }
+
+            #cat-mouth-close {
+                background-image: url('imgs/p.png');
             }
         </style>
     </head>
@@ -78,9 +78,25 @@
                 <img src="imgs/popcat.svg" alt="POPCAT CLASSIC">
             </div>
             <div class="text-box">
-                <div id="click-count">0</div>
-                <div id="op"></div>
+                <div id="cat-mouth-close" class="cat-display">0</div>
             </div>
         </div>
+        <script>
+            let count = 0;
+            let catDisplay = document.getElementById('cat-mouth-close');
+
+            function addCount(){
+                count++;
+                catDisplay.innerHTML = count;
+                catDisplay.id = 'cat-mouth-open';
+            }
+            
+            function closeCount() {
+                catDisplay.id = 'cat-mouth-close';
+            }
+            
+            document.addEventListener("pointerdown", addCount);
+            document.addEventListener('pointerup', closeCount);
+        </script>
     </body>
 </html>
